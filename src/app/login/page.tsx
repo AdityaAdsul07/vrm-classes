@@ -100,7 +100,7 @@ export default function LoginPage() {
                   </code>{" "}
                   and{" "}
                   <code className="rounded bg-white px-1 py-0.5 font-mono text-[11px]">
-                    NEXT_PUBLIC_SUPABASE_ANON_KEY
+                    NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY
                   </code>{" "}
                   in <code className="font-mono text-[11px]">.env.local</code> to
                   enable live login.
